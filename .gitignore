@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dataset files
+Datasets/
+*.csv
+*.pcap
+
+# Model files
+*.pt
+*.pth
+*.h5
+*.pkl
+*.joblib
+
+# Logs
+*.log
+
+# Matplotlib / generated figures
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Cache
+.cache/
+
+# Environment variables
+.env
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# SHAP cache
+shap_cache/
+
+# Kaggle
+kaggle.json
